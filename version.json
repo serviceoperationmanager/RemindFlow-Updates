@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6.0",
+  "versionCode": 8,
+  "versionName": "1.6.1",
   "apkUrl": "https://github.com/serviceoperationmanager/RemindFlow-Updates/releases/latest/download/app-debug.apk",
-  "releaseNotes": "সব রিমাইন্ডার টোন ও জিকির ভয়েস এখন নোটিফিকেশন চেক/স্টপ না করা পর্যন্ত লুপে বাজতে থাকবে।"
+  "releaseNotes": "বাংলা অডিও সংক্ষিপ্ত করা হয়েছে: এখন শুধু বলবে 'দরুদ পাঠ করুন' এবং 'ইস্তেগফার পাঠ করুন'।"
 }
