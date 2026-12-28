@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5.0",
+  "versionCode": 7,
+  "versionName": "1.6.0",
   "apkUrl": "https://github.com/serviceoperationmanager/RemindFlow-Updates/releases/latest/download/app-debug.apk",
-  "releaseNotes": "সবগুলো রিমাইন্ডার অডিও (বাংলা, ইংরেজি ও আরবি ১-৩) এখন ১০০% পরিষ্কার ও নরম পুরুষ নিউরাল কণ্ঠে আপডেট করা হয়েছে।"
+  "releaseNotes": "সব রিমাইন্ডার টোন ও জিকির ভয়েস এখন নোটিফিকেশন চেক/স্টপ না করা পর্যন্ত লুপে বাজতে থাকবে।"
 }
