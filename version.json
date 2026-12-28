@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.6.1",
+  "versionCode": 9,
+  "versionName": "1.6.2",
   "apkUrl": "https://github.com/serviceoperationmanager/RemindFlow-Updates/releases/latest/download/app-debug.apk",
-  "releaseNotes": "বাংলা অডিও সংক্ষিপ্ত করা হয়েছে: এখন শুধু বলবে 'দরুদ পাঠ করুন' এবং 'ইস্তেগফার পাঠ করুন'।"
+  "releaseNotes": "দরুদ ও ইস্তেগফার এখন লুপে না বলে নির্ধারিত সময়ে শুধু একবার বলবে।"
 }
