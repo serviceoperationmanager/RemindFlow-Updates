@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4.0",
+  "versionCode": 6,
+  "versionName": "1.5.0",
   "apkUrl": "https://github.com/serviceoperationmanager/RemindFlow-Updates/releases/latest/download/app-debug.apk",
-  "releaseNotes": "বিল্ট-ইন অফলাইন বাংলা, ইংরেজি ও আরবি (১-৩) অডিও যুক্ত হয়েছে — TTS প্যাক ছাড়াই মুসলিম ডে অ্যাপের মতো সরাসরি শোনা যাবে!"
+  "releaseNotes": "সবগুলো রিমাইন্ডার অডিও (বাংলা, ইংরেজি ও আরবি ১-৩) এখন ১০০% পরিষ্কার ও নরম পুরুষ নিউরাল কণ্ঠে আপডেট করা হয়েছে।"
 }
